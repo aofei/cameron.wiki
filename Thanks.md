@@ -1,1 +1,2 @@
+* [cespare/xxhash](https://github.com/cespare/xxhash): It makes this project able to get data digest efficiently.
 * [Testify](https://github.com/stretchr/testify): It provides a guarantee for this project can work properly.
