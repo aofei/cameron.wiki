@@ -1,2 +1,2 @@
-* [cespare/xxhash](https://github.com/cespare/xxhash): It makes this project able to get data digest efficiently.
-* [stretchr/testify](https://github.com/stretchr/testify): It provides a guarantee for this framework can serve properly.
+* [cespare/xxhash](https://github.com/cespare/xxhash): It makes Cameron able to get data digest efficiently.
+* [stretchr/testify](https://github.com/stretchr/testify): It provides a guarantee for Cameron can serve properly.
