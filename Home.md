@@ -1,4 +1,4 @@
-Welcome to the Cameron wiki, a collection of information about this project.
+Welcome to the Cameron wiki, a collection of information about Cameron.
 
 This wiki is open to editing by any member of the Cameron community with a GitHub account.
 
